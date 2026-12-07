@@ -1,0 +1,793 @@
+<?xml version='1.0' encoding='utf-8'?>
+<indicator name="Заболеваемость с диагнозом психического расстройства и расстройствами поведения" unit="человек на 100 тыс. населения" source="Росстат/Fedstat, Минздрав РФ">
+  <country name="Российская Федерация">
+    <observation year="2018" value="2678.7" />
+    <observation year="2019" value="2680.2" />
+    <observation year="2020" value="2623.3" />
+    <observation year="2021" value="2645.5" />
+    <observation year="2023" value="2719.5" />
+    <observation year="2024" value="2745.1" />
+    <observation year="2025" value="2768.0" />
+    <federal_district name="Центральный федеральный округ">
+      <region name="Белгородская область">
+        <observation year="2018" value="2417.4" />
+        <observation year="2019" value="2391.0" />
+        <observation year="2020" value="2388.8" />
+        <observation year="2021" value="2512.9" />
+        <observation year="2023" value="2673.8" />
+        <observation year="2024" value="2611.7" />
+        <observation year="2025" value="2653.4" />
+      </region>
+      <region name="Брянская область">
+        <observation year="2018" value="1932.2" />
+        <observation year="2019" value="1873.1" />
+        <observation year="2020" value="1856.9" />
+        <observation year="2021" value="1854.3" />
+        <observation year="2023" value="1939.8" />
+        <observation year="2024" value="1913.3" />
+        <observation year="2025" value="1904.3" />
+      </region>
+      <region name="Владимирская область">
+        <observation year="2018" value="3226.7" />
+        <observation year="2019" value="3215.4" />
+        <observation year="2020" value="3142.5" />
+        <observation year="2021" value="3165.5" />
+        <observation year="2023" value="3324.8" />
+        <observation year="2024" value="3285.7" />
+        <observation year="2025" value="3269.3" />
+      </region>
+      <region name="Воронежская область">
+        <observation year="2018" value="2962.6" />
+        <observation year="2019" value="2825.3" />
+        <observation year="2020" value="2757.4" />
+        <observation year="2021" value="2767.0" />
+        <observation year="2023" value="2857.1" />
+        <observation year="2024" value="2908.2" />
+        <observation year="2025" value="2679.3" />
+      </region>
+      <region name="Ивановская область">
+        <observation year="2018" value="3700.4" />
+        <observation year="2019" value="3777.2" />
+        <observation year="2020" value="3652.3" />
+        <observation year="2021" value="3816.2" />
+        <observation year="2023" value="4302.6" />
+        <observation year="2024" value="4236.4" />
+        <observation year="2025" value="4152.3" />
+      </region>
+      <region name="Калужская область">
+        <observation year="2018" value="2978.0" />
+        <observation year="2019" value="2968.1" />
+        <observation year="2020" value="2916.4" />
+        <observation year="2021" value="2942.8" />
+        <observation year="2023" value="2843.6" />
+        <observation year="2024" value="2936.6" />
+        <observation year="2025" value="2980.2" />
+      </region>
+      <region name="Костромская область">
+        <observation year="2018" value="2907.9" />
+        <observation year="2019" value="2799.9" />
+        <observation year="2020" value="2824.5" />
+        <observation year="2021" value="2815.3" />
+        <observation year="2023" value="3090.1" />
+        <observation year="2024" value="3077.7" />
+        <observation year="2025" value="3110.8" />
+      </region>
+      <region name="Курская область">
+        <observation year="2018" value="2787.3" />
+        <observation year="2019" value="2819.0" />
+        <observation year="2020" value="2803.1" />
+        <observation year="2021" value="2808.8" />
+        <observation year="2023" value="3031.8" />
+        <observation year="2024" value="3065.9" />
+        <observation year="2025" value="3024.5" />
+      </region>
+      <region name="Липецкая область">
+        <observation year="2018" value="2993.4" />
+        <observation year="2019" value="3001.2" />
+        <observation year="2020" value="2873.3" />
+        <observation year="2021" value="2957.3" />
+        <observation year="2023" value="2919.9" />
+        <observation year="2024" value="2998.3" />
+        <observation year="2025" value="2976.4" />
+      </region>
+      <region name="Московская область">
+        <observation year="2018" value="2346.4" />
+        <observation year="2019" value="2357.8" />
+        <observation year="2020" value="2344.5" />
+        <observation year="2021" value="2383.9" />
+        <observation year="2023" value="2293.3" />
+        <observation year="2024" value="2333.8" />
+        <observation year="2025" value="2387.5" />
+      </region>
+      <region name="Орловская область">
+        <observation year="2018" value="3583.7" />
+        <observation year="2019" value="3719.0" />
+        <observation year="2020" value="3715.9" />
+        <observation year="2021" value="3782.5" />
+        <observation year="2023" value="4174.6" />
+        <observation year="2024" value="4165.3" />
+        <observation year="2025" value="4224.2" />
+      </region>
+      <region name="Рязанская область">
+        <observation year="2018" value="2392.5" />
+        <observation year="2019" value="2455.7" />
+        <observation year="2020" value="2356.4" />
+        <observation year="2021" value="2420.9" />
+        <observation year="2023" value="2513.7" />
+        <observation year="2024" value="2580.8" />
+        <observation year="2025" value="2568.2" />
+      </region>
+      <region name="Смоленская область">
+        <observation year="2018" value="2912.1" />
+        <observation year="2019" value="3047.8" />
+        <observation year="2020" value="3061.6" />
+        <observation year="2021" value="3042.7" />
+        <observation year="2023" value="3199.8" />
+        <observation year="2024" value="2812.1" />
+        <observation year="2025" value="2666.4" />
+      </region>
+      <region name="Тамбовская область">
+        <observation year="2018" value="2540.9" />
+        <observation year="2019" value="2554.0" />
+        <observation year="2020" value="2520.0" />
+        <observation year="2021" value="2532.2" />
+        <observation year="2023" value="2675.7" />
+        <observation year="2024" value="2754.8" />
+        <observation year="2025" value="2785.5" />
+      </region>
+      <region name="Тверская область">
+        <observation year="2018" value="4072.7" />
+        <observation year="2019" value="3995.2" />
+        <observation year="2020" value="3610.6" />
+        <observation year="2021" value="3708.3" />
+        <observation year="2023" value="3342.4" />
+        <observation year="2024" value="3216.0" />
+        <observation year="2025" value="2251.8" />
+      </region>
+      <region name="Тульская область">
+        <observation year="2018" value="2625.7" />
+        <observation year="2019" value="2664.0" />
+        <observation year="2020" value="2564.5" />
+        <observation year="2021" value="2499.7" />
+        <observation year="2023" value="2490.6" />
+        <observation year="2024" value="2496.0" />
+        <observation year="2025" value="2535.0" />
+      </region>
+      <region name="Ярославская область">
+        <observation year="2018" value="3259.7" />
+        <observation year="2019" value="3246.4" />
+        <observation year="2020" value="3202.9" />
+        <observation year="2021" value="3252.2" />
+        <observation year="2023" value="3390.7" />
+        <observation year="2024" value="3449.4" />
+        <observation year="2025" value="3419.3" />
+      </region>
+      <region name="г. Москва">
+        <observation year="2018" value="1502.1" />
+        <observation year="2019" value="1454.8" />
+        <observation year="2020" value="1455.9" />
+        <observation year="2021" value="1566.6" />
+        <observation year="2023" value="1739.7" />
+        <observation year="2024" value="1878.0" />
+        <observation year="2025" value="1990.4" />
+      </region>
+    </federal_district>
+    <federal_district name="Северо-Западный федеральный округ">
+      <region name="Республика Карелия">
+        <observation year="2018" value="2958.6" />
+        <observation year="2019" value="3012.3" />
+        <observation year="2020" value="3023.3" />
+        <observation year="2021" value="3077.6" />
+        <observation year="2023" value="3695.7" />
+        <observation year="2024" value="3672.6" />
+        <observation year="2025" value="3917.1" />
+      </region>
+      <region name="Республика Коми">
+        <observation year="2018" value="2992.7" />
+        <observation year="2019" value="2985.9" />
+        <observation year="2020" value="2742.8" />
+        <observation year="2021" value="2779.7" />
+        <observation year="2023" value="3356.0" />
+        <observation year="2024" value="3599.4" />
+        <observation year="2025" value="3749.8" />
+      </region>
+      <region name="Архангельская область">
+        <observation year="2018" value="2755.5" />
+        <observation year="2019" value="2854.2" />
+        <observation year="2020" value="2853.6" />
+        <observation year="2021" value="2906.7" />
+        <observation year="2023" value="3474.3" />
+        <observation year="2024" value="3533.0" />
+        <observation year="2025" value="" />
+      </region>
+      <region name="Ненецкий автономный округ (Архангельская область)">
+        <observation year="2018" value="3486.4" />
+        <observation year="2019" value="3721.3" />
+        <observation year="2020" value="3500.3" />
+        <observation year="2021" value="3374.7" />
+        <observation year="2023" value="3878.4" />
+        <observation year="2024" value="3910.6" />
+        <observation year="2025" value="3739.3" />
+      </region>
+      <region name="Вологодская область">
+        <observation year="2018" value="2935.8" />
+        <observation year="2019" value="2844.8" />
+        <observation year="2020" value="2867.7" />
+        <observation year="2021" value="2934.0" />
+        <observation year="2023" value="3197.8" />
+        <observation year="2024" value="3035.0" />
+        <observation year="2025" value="2865.4" />
+      </region>
+      <region name="Калининградская область">
+        <observation year="2018" value="2011.7" />
+        <observation year="2019" value="2020.7" />
+        <observation year="2020" value="1963.3" />
+        <observation year="2021" value="2137.5" />
+        <observation year="2023" value="2531.3" />
+        <observation year="2024" value="2454.4" />
+        <observation year="2025" value="3043.9" />
+      </region>
+      <region name="Ленинградская область">
+        <observation year="2018" value="2264.1" />
+        <observation year="2019" value="2313.3" />
+        <observation year="2020" value="2202.9" />
+        <observation year="2021" value="2109.6" />
+        <observation year="2023" value="2124.3" />
+        <observation year="2024" value="2155.8" />
+        <observation year="2025" value="2303.2" />
+      </region>
+      <region name="Мурманская область">
+        <observation year="2018" value="2316.4" />
+        <observation year="2019" value="2374.7" />
+        <observation year="2020" value="2309.8" />
+        <observation year="2021" value="2369.3" />
+        <observation year="2023" value="2753.9" />
+        <observation year="2024" value="2895.1" />
+        <observation year="2025" value="2852.2" />
+      </region>
+      <region name="Новгородская область">
+        <observation year="2018" value="3074.2" />
+        <observation year="2019" value="3053.3" />
+        <observation year="2020" value="3019.2" />
+        <observation year="2021" value="2986.4" />
+        <observation year="2023" value="2983.0" />
+        <observation year="2024" value="2932.7" />
+        <observation year="2025" value="2905.7" />
+      </region>
+      <region name="Псковская область">
+        <observation year="2018" value="3186.9" />
+        <observation year="2019" value="3176.0" />
+        <observation year="2020" value="3202.3" />
+        <observation year="2021" value="3154.9" />
+        <observation year="2023" value="3305.5" />
+        <observation year="2024" value="3334.8" />
+        <observation year="2025" value="3409.5" />
+      </region>
+      <region name="г. Санкт-Петербург">
+        <observation year="2018" value="2662.0" />
+        <observation year="2019" value="2854.6" />
+        <observation year="2020" value="2846.0" />
+        <observation year="2021" value="2951.7" />
+        <observation year="2023" value="3098.7" />
+        <observation year="2024" value="3196.0" />
+        <observation year="2025" value="3304.4" />
+      </region>
+    </federal_district>
+    <federal_district name="Южный федеральный округ">
+      <region name="Республика Адыгея">
+        <observation year="2018" value="2517.1" />
+        <observation year="2019" value="2625.9" />
+        <observation year="2020" value="2633.2" />
+        <observation year="2021" value="2615.9" />
+        <observation year="2023" value="2610.5" />
+        <observation year="2024" value="2689.8" />
+        <observation year="2025" value="2861.4" />
+      </region>
+      <region name="Республика Калмыкия">
+        <observation year="2018" value="2869.8" />
+        <observation year="2019" value="2973.8" />
+        <observation year="2020" value="2921.8" />
+        <observation year="2021" value="2919.8" />
+        <observation year="2023" value="3059.2" />
+        <observation year="2024" value="3085.9" />
+        <observation year="2025" value="3078.6" />
+      </region>
+      <region name="Республика Крым">
+        <observation year="2018" value="2444.1" />
+        <observation year="2019" value="2442.4" />
+        <observation year="2020" value="2373.9" />
+        <observation year="2021" value="2479.0" />
+        <observation year="2023" value="2483.4" />
+        <observation year="2024" value="2500.6" />
+        <observation year="2025" value="2511.0" />
+      </region>
+      <region name="Краснодарский край">
+        <observation year="2018" value="2737.0" />
+        <observation year="2019" value="2750.5" />
+        <observation year="2020" value="2610.4" />
+        <observation year="2021" value="2559.3" />
+        <observation year="2023" value="2683.4" />
+        <observation year="2024" value="2824.5" />
+        <observation year="2025" value="2991.5" />
+      </region>
+      <region name="Астраханская область">
+        <observation year="2018" value="3176.2" />
+        <observation year="2019" value="3230.5" />
+        <observation year="2020" value="3318.4" />
+        <observation year="2021" value="3457.1" />
+        <observation year="2023" value="3699.9" />
+        <observation year="2024" value="3728.5" />
+        <observation year="2025" value="3652.1" />
+      </region>
+      <region name="Волгоградская область">
+        <observation year="2018" value="2883.3" />
+        <observation year="2019" value="2901.3" />
+        <observation year="2020" value="2935.2" />
+        <observation year="2021" value="3115.0" />
+        <observation year="2023" value="3269.4" />
+        <observation year="2024" value="3269.0" />
+        <observation year="2025" value="3246.5" />
+      </region>
+      <region name="Ростовская область">
+        <observation year="2018" value="2306.7" />
+        <observation year="2019" value="2358.6" />
+        <observation year="2020" value="2340.0" />
+        <observation year="2021" value="2405.9" />
+        <observation year="2023" value="2455.5" />
+        <observation year="2024" value="2445.0" />
+        <observation year="2025" value="2452.3" />
+      </region>
+      <region name="г. Севастополь">
+        <observation year="2018" value="1545.7" />
+        <observation year="2019" value="1489.6" />
+        <observation year="2020" value="1499.5" />
+        <observation year="2021" value="1252.6" />
+        <observation year="2023" value="1149.3" />
+        <observation year="2024" value="1095.0" />
+        <observation year="2025" value="1036.4" />
+      </region>
+    </federal_district>
+    <federal_district name="Северо-Кавказский федеральный округ">
+      <region name="Республика Дагестан">
+        <observation year="2018" value="2672.0" />
+        <observation year="2019" value="2510.0" />
+        <observation year="2020" value="2468.5" />
+        <observation year="2021" value="2445.3" />
+        <observation year="2023" value="2383.8" />
+        <observation year="2024" value="2446.4" />
+        <observation year="2025" value="2483.5" />
+      </region>
+      <region name="Республика Ингушетия">
+        <observation year="2018" value="1238.6" />
+        <observation year="2019" value="1308.4" />
+        <observation year="2020" value="1351.9" />
+        <observation year="2021" value="1381.0" />
+        <observation year="2023" value="1509.0" />
+        <observation year="2024" value="1524.3" />
+        <observation year="2025" value="1570.5" />
+      </region>
+      <region name="Кабардино-Балкарская Республика">
+        <observation year="2018" value="1429.5" />
+        <observation year="2019" value="1439.8" />
+        <observation year="2020" value="1423.0" />
+        <observation year="2021" value="1467.8" />
+        <observation year="2023" value="1463.7" />
+        <observation year="2024" value="1496.3" />
+        <observation year="2025" value="1773.8" />
+      </region>
+      <region name="Карачаево-Черкесская Республика">
+        <observation year="2018" value="2148.8" />
+        <observation year="2019" value="2112.5" />
+        <observation year="2020" value="2103.4" />
+        <observation year="2021" value="2137.5" />
+        <observation year="2023" value="2216.9" />
+        <observation year="2024" value="2227.3" />
+        <observation year="2025" value="2266.5" />
+      </region>
+      <region name="Республика Северная Осетия - Алания">
+        <observation year="2018" value="1222.0" />
+        <observation year="2019" value="1281.7" />
+        <observation year="2020" value="1335.2" />
+        <observation year="2021" value="1377.4" />
+        <observation year="2023" value="1531.7" />
+        <observation year="2024" value="1550.6" />
+        <observation year="2025" value="1532.9" />
+      </region>
+      <region name="Чеченская Республика">
+        <observation year="2018" value="730.9" />
+        <observation year="2019" value="778.6" />
+        <observation year="2020" value="790.7" />
+        <observation year="2021" value="876.2" />
+        <observation year="2023" value="914.7" />
+        <observation year="2024" value="931.4" />
+        <observation year="2025" value="1036.6" />
+      </region>
+      <region name="Ставропольский край">
+        <observation year="2018" value="2405.9" />
+        <observation year="2019" value="2469.9" />
+        <observation year="2020" value="2446.5" />
+        <observation year="2021" value="2453.6" />
+        <observation year="2023" value="2399.3" />
+        <observation year="2024" value="2418.0" />
+        <observation year="2025" value="2487.0" />
+      </region>
+    </federal_district>
+    <federal_district name="Приволжский федеральный округ">
+      <region name="Республика Башкортостан">
+        <observation year="2018" value="3550.7" />
+        <observation year="2019" value="3579.7" />
+        <observation year="2020" value="3591.5" />
+        <observation year="2021" value="3652.3" />
+        <observation year="2023" value="3686.8" />
+        <observation year="2024" value="3705.6" />
+        <observation year="2025" value="3769.9" />
+      </region>
+      <region name="Республика Марий Эл">
+        <observation year="2018" value="2897.2" />
+        <observation year="2019" value="3037.3" />
+        <observation year="2020" value="3076.5" />
+        <observation year="2021" value="3070.2" />
+        <observation year="2023" value="3263.2" />
+        <observation year="2024" value="3357.6" />
+        <observation year="2025" value="3520.6" />
+      </region>
+      <region name="Республика Мордовия">
+        <observation year="2018" value="2640.2" />
+        <observation year="2019" value="2674.4" />
+        <observation year="2020" value="2582.6" />
+        <observation year="2021" value="2648.1" />
+        <observation year="2023" value="2729.2" />
+        <observation year="2024" value="2920.5" />
+        <observation year="2025" value="2883.7" />
+      </region>
+      <region name="Республика Татарстан (Татарстан)">
+        <observation year="2018" value="2186.0" />
+        <observation year="2019" value="2186.5" />
+        <observation year="2020" value="2175.7" />
+        <observation year="2021" value="2196.1" />
+        <observation year="2023" value="2168.9" />
+        <observation year="2024" value="2190.0" />
+        <observation year="2025" value="2210.5" />
+      </region>
+      <region name="Удмуртская Республика">
+        <observation year="2018" value="2450.2" />
+        <observation year="2019" value="2459.8" />
+        <observation year="2020" value="2540.2" />
+        <observation year="2021" value="2538.8" />
+        <observation year="2023" value="2690.5" />
+        <observation year="2024" value="2766.3" />
+        <observation year="2025" value="2831.4" />
+      </region>
+      <region name="Чувашская Республика - Чувашия">
+        <observation year="2018" value="2803.9" />
+        <observation year="2019" value="2788.8" />
+        <observation year="2020" value="2682.2" />
+        <observation year="2021" value="2691.0" />
+        <observation year="2023" value="2942.4" />
+        <observation year="2024" value="3047.9" />
+        <observation year="2025" value="3189.5" />
+      </region>
+      <region name="Пермский край">
+        <observation year="2018" value="3539.0" />
+        <observation year="2019" value="3383.2" />
+        <observation year="2020" value="3067.7" />
+        <observation year="2021" value="3088.0" />
+        <observation year="2023" value="3230.8" />
+        <observation year="2024" value="3146.2" />
+        <observation year="2025" value="3068.6" />
+      </region>
+      <region name="Кировская область">
+        <observation year="2018" value="3625.7" />
+        <observation year="2019" value="3645.9" />
+        <observation year="2020" value="3600.8" />
+        <observation year="2021" value="3140.4" />
+        <observation year="2023" value="3247.6" />
+        <observation year="2024" value="3545.8" />
+        <observation year="2025" value="3538.1" />
+      </region>
+      <region name="Нижегородская область">
+        <observation year="2018" value="2424.2" />
+        <observation year="2019" value="2562.2" />
+        <observation year="2020" value="2438.0" />
+        <observation year="2021" value="2441.5" />
+        <observation year="2023" value="2614.2" />
+        <observation year="2024" value="2614.2" />
+        <observation year="2025" value="2665.5" />
+      </region>
+      <region name="Оренбургская область">
+        <observation year="2018" value="3001.2" />
+        <observation year="2019" value="3010.6" />
+        <observation year="2020" value="2980.1" />
+        <observation year="2021" value="2966.0" />
+        <observation year="2023" value="3160.4" />
+        <observation year="2024" value="3110.5" />
+        <observation year="2025" value="3137.1" />
+      </region>
+      <region name="Пензенская область">
+        <observation year="2018" value="3236.8" />
+        <observation year="2019" value="3034.3" />
+        <observation year="2020" value="2895.3" />
+        <observation year="2021" value="2909.3" />
+        <observation year="2023" value="2947.2" />
+        <observation year="2024" value="2894.9" />
+        <observation year="2025" value="2837.1" />
+      </region>
+      <region name="Самарская область">
+        <observation year="2018" value="1934.9" />
+        <observation year="2019" value="1987.2" />
+        <observation year="2020" value="2197.3" />
+        <observation year="2021" value="2139.2" />
+        <observation year="2023" value="2372.1" />
+        <observation year="2024" value="2435.6" />
+        <observation year="2025" value="2496.2" />
+      </region>
+      <region name="Саратовская область">
+        <observation year="2018" value="2752.5" />
+        <observation year="2019" value="2783.5" />
+        <observation year="2020" value="2739.2" />
+        <observation year="2021" value="2788.6" />
+        <observation year="2023" value="2761.9" />
+        <observation year="2024" value="2842.1" />
+        <observation year="2025" value="2874.7" />
+      </region>
+      <region name="Ульяновская область">
+        <observation year="2018" value="2813.4" />
+        <observation year="2019" value="2826.9" />
+        <observation year="2020" value="2848.5" />
+        <observation year="2021" value="2811.7" />
+        <observation year="2023" value="2560.2" />
+        <observation year="2024" value="2589.2" />
+        <observation year="2025" value="2619.4" />
+      </region>
+    </federal_district>
+    <federal_district name="Уральский федеральный округ">
+      <region name="Курганская область">
+        <observation year="2018" value="3267.5" />
+        <observation year="2019" value="3316.9" />
+        <observation year="2020" value="3285.9" />
+        <observation year="2021" value="3328.7" />
+        <observation year="2023" value="3610.9" />
+        <observation year="2024" value="3689.4" />
+        <observation year="2025" value="3659.5" />
+      </region>
+      <region name="Свердловская область">
+        <observation year="2018" value="2627.9" />
+        <observation year="2019" value="2696.1" />
+        <observation year="2020" value="2819.3" />
+        <observation year="2021" value="3001.4" />
+        <observation year="2023" value="3150.7" />
+        <observation year="2024" value="3125.4" />
+        <observation year="2025" value="3142.1" />
+      </region>
+      <region name="Ханты-Мансийский автономный округ - Югра (Тюменская область)">
+        <observation year="2018" value="2026.8" />
+        <observation year="2019" value="2082.5" />
+        <observation year="2020" value="2018.8" />
+        <observation year="2021" value="2050.6" />
+        <observation year="2023" value="2299.5" />
+        <observation year="2024" value="2366.5" />
+        <observation year="2025" value="2447.5" />
+      </region>
+      <region name="Ямало-Ненецкий автономный округ (Тюменская область)">
+        <observation year="2018" value="4279.7" />
+        <observation year="2019" value="4247.1" />
+        <observation year="2020" value="4165.5" />
+        <observation year="2021" value="4277.8" />
+        <observation year="2023" value="4955.2" />
+        <observation year="2024" value="5044.2" />
+        <observation year="2025" value="4951.0" />
+      </region>
+      <region name="Тюменская область (кроме Ханты-Мансийского автономного округа-Югры и Ямало-Ненецкого автономного округа)">
+        <observation year="2018" value="2284.0" />
+        <observation year="2019" value="2317.3" />
+        <observation year="2020" value="2270.2" />
+        <observation year="2021" value="" />
+        <observation year="2023" value="2255.4" />
+        <observation year="2024" value="2309.8" />
+        <observation year="2025" value="2315.7" />
+      </region>
+      <region name="Челябинская область">
+        <observation year="2018" value="3813.0" />
+        <observation year="2019" value="3931.7" />
+        <observation year="2020" value="3909.2" />
+        <observation year="2021" value="3658.3" />
+        <observation year="2023" value="3751.5" />
+        <observation year="2024" value="3452.0" />
+        <observation year="2025" value="3127.6" />
+      </region>
+    </federal_district>
+    <federal_district name="Сибирский федеральный округ">
+      <region name="Республика Алтай">
+        <observation year="2018" value="2118.0" />
+        <observation year="2019" value="2027.7" />
+        <observation year="2020" value="1910.7" />
+        <observation year="2021" value="1939.8" />
+        <observation year="2023" value="2033.0" />
+        <observation year="2024" value="2261.1" />
+        <observation year="2025" value="2256.1" />
+      </region>
+      <region name="Республика Тыва">
+        <observation year="2018" value="2226.4" />
+        <observation year="2019" value="1986.6" />
+        <observation year="2020" value="1975.1" />
+        <observation year="2021" value="1941.5" />
+        <observation year="2023" value="1927.2" />
+        <observation year="2024" value="1975.4" />
+        <observation year="2025" value="2019.0" />
+      </region>
+      <region name="Республика Хакасия">
+        <observation year="2018" value="2751.1" />
+        <observation year="2019" value="2692.1" />
+        <observation year="2020" value="2726.9" />
+        <observation year="2021" value="2771.4" />
+        <observation year="2023" value="2509.7" />
+        <observation year="2024" value="2543.0" />
+        <observation year="2025" value="2663.1" />
+      </region>
+      <region name="Алтайский край">
+        <observation year="2018" value="5208.6" />
+        <observation year="2019" value="4924.8" />
+        <observation year="2020" value="4184.2" />
+        <observation year="2021" value="3976.8" />
+        <observation year="2023" value="3241.3" />
+        <observation year="2024" value="3008.7" />
+        <observation year="2025" value="2875.9" />
+      </region>
+      <region name="Красноярский край">
+        <observation year="2018" value="3244.9" />
+        <observation year="2019" value="2937.2" />
+        <observation year="2020" value="2655.8" />
+        <observation year="2021" value="2583.3" />
+        <observation year="2023" value="2615.1" />
+        <observation year="2024" value="2623.1" />
+        <observation year="2025" value="2639.2" />
+      </region>
+      <region name="Иркутская область">
+        <observation year="2018" value="3254.4" />
+        <observation year="2019" value="3187.4" />
+        <observation year="2020" value="3115.8" />
+        <observation year="2021" value="3091.8" />
+        <observation year="2023" value="3015.4" />
+        <observation year="2024" value="2773.2" />
+        <observation year="2025" value="2701.2" />
+      </region>
+      <region name="Кемеровская область">
+        <observation year="2018" value="3175.4" />
+        <observation year="2019" value="3227.2" />
+        <observation year="2020" value="3175.7" />
+        <observation year="2021" value="3182.4" />
+        <observation year="2023" value="3145.8" />
+        <observation year="2024" value="3176.7" />
+        <observation year="2025" value="3217.8" />
+      </region>
+      <region name="Новосибирская область">
+        <observation year="2018" value="2850.0" />
+        <observation year="2019" value="2908.9" />
+        <observation year="2020" value="2862.5" />
+        <observation year="2021" value="2919.7" />
+        <observation year="2023" value="3003.4" />
+        <observation year="2024" value="3056.4" />
+        <observation year="2025" value="3140.3" />
+      </region>
+      <region name="Омская область">
+        <observation year="2018" value="3252.0" />
+        <observation year="2019" value="3121.8" />
+        <observation year="2020" value="2987.8" />
+        <observation year="2021" value="2997.4" />
+        <observation year="2023" value="3131.1" />
+        <observation year="2024" value="3160.3" />
+        <observation year="2025" value="3117.8" />
+      </region>
+      <region name="Томская область">
+        <observation year="2018" value="3206.3" />
+        <observation year="2019" value="3283.2" />
+        <observation year="2020" value="2848.7" />
+        <observation year="2021" value="2910.4" />
+        <observation year="2023" value="3374.8" />
+        <observation year="2024" value="3644.9" />
+        <observation year="2025" value="3713.4" />
+      </region>
+    </federal_district>
+    <federal_district name="Дальневосточный федеральный округ">
+      <region name="Республика Бурятия">
+        <observation year="2018" value="3387.2" />
+        <observation year="2019" value="3377.2" />
+        <observation year="2020" value="3416.4" />
+        <observation year="2021" value="3517.9" />
+        <observation year="2023" value="3805.7" />
+        <observation year="2024" value="3897.6" />
+        <observation year="2025" value="3791.5" />
+      </region>
+      <region name="Республика Саха (Якутия)">
+        <observation year="2018" value="1730.1" />
+        <observation year="2019" value="1837.2" />
+        <observation year="2020" value="1795.7" />
+        <observation year="2021" value="1824.8" />
+        <observation year="2023" value="1974.4" />
+        <observation year="2024" value="2015.8" />
+        <observation year="2025" value="2139.8" />
+      </region>
+      <region name="Забайкальский край">
+        <observation year="2018" value="3106.1" />
+        <observation year="2019" value="3139.4" />
+        <observation year="2020" value="3056.1" />
+        <observation year="2021" value="3188.5" />
+        <observation year="2023" value="3267.9" />
+        <observation year="2024" value="3298.9" />
+        <observation year="2025" value="3330.1" />
+      </region>
+      <region name="Камчатский край">
+        <observation year="2018" value="2389.7" />
+        <observation year="2019" value="2498.4" />
+        <observation year="2020" value="2323.8" />
+        <observation year="2021" value="2267.5" />
+        <observation year="2023" value="2436.2" />
+        <observation year="2024" value="2388.0" />
+        <observation year="2025" value="2296.0" />
+      </region>
+      <region name="Приморский край">
+        <observation year="2018" value="2971.4" />
+        <observation year="2019" value="2975.5" />
+        <observation year="2020" value="2893.1" />
+        <observation year="2021" value="2886.7" />
+        <observation year="2023" value="2987.5" />
+        <observation year="2024" value="2987.2" />
+        <observation year="2025" value="3033.9" />
+      </region>
+      <region name="Хабаровский край">
+        <observation year="2018" value="2682.3" />
+        <observation year="2019" value="2674.1" />
+        <observation year="2020" value="2708.0" />
+        <observation year="2021" value="2720.5" />
+        <observation year="2023" value="2813.7" />
+        <observation year="2024" value="2815.7" />
+        <observation year="2025" value="2731.3" />
+      </region>
+      <region name="Амурская область">
+        <observation year="2018" value="3319.9" />
+        <observation year="2019" value="3277.0" />
+        <observation year="2020" value="2939.5" />
+        <observation year="2021" value="2945.6" />
+        <observation year="2023" value="3132.1" />
+        <observation year="2024" value="3150.9" />
+        <observation year="2025" value="3144.8" />
+      </region>
+      <region name="Магаданская область">
+        <observation year="2018" value="2632.8" />
+        <observation year="2019" value="2555.3" />
+        <observation year="2020" value="2394.6" />
+        <observation year="2021" value="2335.4" />
+        <observation year="2023" value="2347.5" />
+        <observation year="2024" value="2317.0" />
+        <observation year="2025" value="2193.3" />
+      </region>
+      <region name="Сахалинская область">
+        <observation year="2018" value="2396.0" />
+        <observation year="2019" value="2511.0" />
+        <observation year="2020" value="2494.2" />
+        <observation year="2021" value="2384.6" />
+        <observation year="2023" value="2822.2" />
+        <observation year="2024" value="2896.2" />
+        <observation year="2025" value="2953.3" />
+      </region>
+      <region name="Еврейская автономная область">
+        <observation year="2018" value="3909.0" />
+        <observation year="2019" value="3790.2" />
+        <observation year="2020" value="4214.0" />
+        <observation year="2021" value="4362.9" />
+        <observation year="2023" value="4686.8" />
+        <observation year="2024" value="4818.2" />
+        <observation year="2025" value="4907.6" />
+      </region>
+      <region name="Чукотский автономный округ">
+        <observation year="2018" value="5480.2" />
+        <observation year="2019" value="5627.9" />
+        <observation year="2020" value="5573.9" />
+        <observation year="2021" value="5861.4" />
+        <observation year="2023" value="5898.8" />
+        <observation year="2024" value="5805.4" />
+        <observation year="2025" value="6011.1" />
+      </region>
+    </federal_district>
+  </country>
+</indicator>
